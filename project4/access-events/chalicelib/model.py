@@ -6,10 +6,7 @@ never a Scan:
   P2  the latest N accesses of user U, newest first
   P3  one event by its event_id
 
-Write your design here first (it becomes "Data model" in your README):
-  TODO A1: table(s), partition key and sort key values for P1, P2 and P3
-
-  | Pattern | Table | Partition key | Sort key | Operation |
+| Pattern | Table | Partition key | Sort key | Operation |
 |---|---|---|---|---|
 | P1 building + day | access | BLDG#<building_code>#<YYY-MM-DD> |  <access_time>#<event_id>  | Query, oldest first |
 | P2 user, newest first | access | USER#<user_identity> | <access_time>#<event_id> | Query,  ScanIndexForward=False,Limit=N |

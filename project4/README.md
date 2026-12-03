@@ -28,6 +28,7 @@ _(replace: your table(s) and keys. For each access pattern: the partition key va
 | P2 user, newest first | access | ```USER#<user_identity>``` | ```<access_time>#<event_id>``` | Query, ``` ScanIndexForward=False,Limit=N``` |
 | P3 one event | access | ```EVENT#<event_id>``` | ```EVENT``` | GetItem |
 
+
 ## Design decisions
 
 Answer each in 2-4 sentences, in your own words, with your own numbers.
