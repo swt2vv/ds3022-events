@@ -24,9 +24,9 @@ _(replace: your table(s) and keys. For each access pattern: the partition key va
 
 | Pattern | Table | Partition key | Sort key | Operation |
 |---|---|---|---|---|
-| P1 building + day | TODO | TODO | TODO | TODO |
-| P2 user, newest first | TODO | TODO | TODO | TODO |
-| P3 one event | TODO | TODO | TODO | TODO |
+| P1 building + day | access | ``` BLDG#<building_code>#<YYY-MM-DD> ``` | ``` <access_time>#<event_id> ``` | Query, oldest first |
+| P2 user, newest first | access | ```USER#<user_identity>``` | ```<access_time>#<event_id>``` | Query, ``` ScanIndexForward=False,Limit=N``` |
+| P3 one event | access | ```EVENT#<event_id>``` | ```EVENT``` | GetItem |
 
 ## Design decisions
 
